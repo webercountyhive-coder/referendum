@@ -1,5 +1,21 @@
 const REFERENDUMS = [
   {
+    id: "harrisville-lba-bond-petition-2024",
+    county: "Weber County",
+    city: "Harrisville",
+    title: "Harrisville's 2024 Bond Petition, and the Rule Change That Came Right Before It",
+    subtitle: "Residents filed a 20% petition that meant a lease revenue bond could not be issued without a public vote. The city then decided not to pursue it.",
+    resolution: "Resolutions 24-07 and 24-08 (May 14, 2024); Resolution 24-12 denied (Aug. 13, 2024)",
+    filedDate: "2024-06-14",
+    referableDate: "N/A (bond-election petition under Utah Code 17D-2-502, not a referendum)",
+    lastUpdated: "2026-11-18",
+    tags: ["bond petition", "lease revenue bond", "S.B. 100 (2024)", "Weber County", "legislative history"],
+    status: "confirmed",
+    keyFigure: "20% petition (2024 lease bond) vs. 35% in the city's 2025 sales tax bond notice",
+    summary: "On May 14, 2024, Harrisville's council and building authority voted 5-0 to allow up to $10 million in lease revenue bonds for the 750 West complex. The notice gave residents 30 days to file a petition signed by 20% of active voters. The city says a petition with enough signatures arrived June 14, 2024, and the city stopped pursuing the bond; on Aug. 13 it voted 5-0 against a general obligation bond election. In 2025 the city's notice for a $3.5 million sales tax bond said 35%. S.B. 100 (2024) had moved sales tax bonds into the referendum process; why 35% was used is an open question. Signature totals not yet located.",
+    link: "harrisville-2024-bond-petition.html"
+  },
+  {
     id: "eagle-mountain-r62-2026",
     county: "Utah County",
     city: "Eagle Mountain",

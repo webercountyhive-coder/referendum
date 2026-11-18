@@ -81,6 +81,16 @@ var HBX = {
       "callNumber": "RF 100.11",
       "slug": "uintah-prop-9-form-of-government-plain",
       "name": "Uintah County Prop 9, in Plain Words"
+    },
+    {
+      "callNumber": "RF 100.12",
+      "slug": "harrisville-2024-bond-petition",
+      "name": "Harrisville's 2024 Bond Petition and S.B. 100"
+    },
+    {
+      "callNumber": "RF 100.13",
+      "slug": "harrisville-2024-bond-petition-plain",
+      "name": "Harrisville's Bond Petition, in Plain Words"
     }
   ],
   "shelves": {
